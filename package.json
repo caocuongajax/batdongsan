@@ -39,7 +39,7 @@
     "slug": "^3.3.0"
   },
   "devDependencies": {
-    "@babel/core": "7.10.2",
+    "@babel/core": "7.29.6",
     "@babel/runtime": "7.10.2",
     "@react-native-community/eslint-config": "0.0.5",
     "babel-jest": "24.9.0",
